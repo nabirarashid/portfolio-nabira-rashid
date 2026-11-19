@@ -20,7 +20,7 @@ const now: NowEntry[] = [
     title: "rankllm",
     status: "currently",
     description:
-      "an open source reranking library in jimmy lin's castorini group. i work on how much of a benchmark score is the model and how much is the way it was measured.",
+      "an open source reranking library in jimmy lin's castorini group. i work on whether a reranker that looks better actually is better.",
     link: "https://github.com/castorini/rank_llm",
     linkLabel: "github",
   },
