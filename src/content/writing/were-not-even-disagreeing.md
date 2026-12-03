@@ -6,7 +6,9 @@ cover: https://images.unsplash.com/photo-1459356067573-0a190eb1fcf5?crop=entropy
 substack: https://nabirarashid.substack.com/p/were-not-even-disagreeing
 ---
 
-there’s an idea from my philosophy class that i’ve been thinking about a lot lately, and i feel like it explains so much about the fundamental disagreements we have as individuals and societies. here’s my attempt to have a crack at it!
+there’s an idea from my philosophy class that i’ve been thinking about a lot lately, and i feel like it explains so much about the fundamental disagreements we have as individuals, and as societies.
+
+here’s my attempt to have a crack at it!
 
 ## the rules of the game
 
@@ -20,7 +22,7 @@ a little more jargon to introduce since i bring it up later: a community that pl
 
 when we first covered this in class, i honestly had alarm bells ringing in my head about how fragile this system is. once you understand what holds an epistemic community together, it becomes quite apparent how many things in modern (and even past) life quietly take it apart by disrupting the shared foundation we rely on.
 
-there were three main ideas i thought i’d cover.
+there were three main ways i thought i’d cover.
 
 ## station one: the inputs
 
@@ -34,7 +36,7 @@ the search engine honestly seems like a pretty tame version of what we have now.
 
 another case i thought of is a little different in nature, and i have to be careful with it since it is a more sensitive topic to touch on.
 
-faith is defined as believing in something without the need for evidence. i totally respect the idea of faith, but once you run the logic of faith through the assertion rules, you realize the complications. you can’t really do your due diligence when you make a claim under faith, since you can’t be asked for evidence because it was never based on it in the first place. in this case, you can’t be held accountable to defend or retract statements, which means faith becomes exempt from the norms of assertion.
+faith is defined as believing in something without the need for evidence. i totally respect the idea of faith, but once you run the logic of faith through the assertion rules, you realize the complications. you can’t really do your due diligence when you make a claim under faith, where you can’t be asked for evidence because it was never based on it in the first place. in this case, you can’t be held accountable to defend or retract statements, which means faith becomes exempt from the norms of assertion.
 
 i’m not going to pretend like i’m the first person who’s been stuck here since there’s been too many philosophers dedicating their lives to this subject. it can also be argued that faith doesn’t **break** the rules of assertion but rather **sits outside** them by design. either way, this certainly complicates how arguments and communication operate in a society holding a variety of faiths, where it becomes hard to build a satisfactory shared picture.
 
@@ -60,9 +62,9 @@ so those were the three aspects i felt strongly about, but there’s one last th
 
 i’m sure plato’s cave allegory is something many of us are familiar with, but for those who aren’t: there’s prisoners chained up watching shadows on a wall, one of them escapes and sees the real world, but when he comes back to enlighten the others in the cave, nobody believes him. the famous point is that the prisoners aren’t aware of the cave and they believe the shadows to be reality.
 
-plato wrote the story with a guaranteed “outside” where the freed prisoner had seen the sun. i pondered over this and had the realization that in our extremely nuanced lives in this world, we don’t really have that clear, guaranteed reality. in real life, there’s no defined way to tell apart the prisoner who has actually seen the sun and the prisoner who feels that confidence from inside the cave, since all of us could very well be either one.
+plato wrote the story with a guaranteed “outside” where the freed prisoner had seen the sun. i pondered over this and had the realization that in our extremely nuanced lives in this world, we don’t really have that clear, guaranteed reality. in real life, there’s no defined way to tell apart the prisoner who has actually seen the sun and the prisoner who feels that confidence from inside the cave, since all of us could very well be either one. and this introduces much grey area in the quarrels over determining who gets to decide what concretizes as a community’s base knowledge.
 
-and by all of us, i specifically mean me! this entire essay is from my perspective, heavily shaped by my philosophy class and a Substack feed tailored to my beliefs. i could certainly also be in an echo chamber, and so i don’t have the credibility to claim whose “state of the art” is real and valid.
+stepping away from the bigger picture for a moment, i want to focus on me. this entire essay is from my perspective, heavily shaped by my philosophy class and a Substack feed tailored to my beliefs. i could certainly also be in an echo chamber, and so i don’t have the credibility to claim whose “state of the art” is real and valid.
 
 ## what’s left, then
 
@@ -70,4 +72,4 @@ related to what i mentioned in my third example, you may realize most fights you
 
 once again, i’ll stress that it’s really challenging to decide who truly has seen the “sun” and has the authority to define the state of the art.
 
-but to a certain extent, that disagreement is essentially also part of the process we’ve gone through thousands of times over human civilization, which has proved to fundamentally rely on that very disagreement.
+but to a certain extent, this disagreement has also been part of the process we’ve gone through thousands of times over human civilization. so you could say it has proved to fundamentally rely on that very disagreement.
