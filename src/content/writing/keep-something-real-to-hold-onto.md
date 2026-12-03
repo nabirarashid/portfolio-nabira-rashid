@@ -1,97 +1,81 @@
 ---
 title: keep something real to hold onto
 date: 2026-09-23
-excerpt: on ai-generated music, harry frankfurt, and why staying close to real human work is starting to feel less optional.
+excerpt: how ai-generated music taught me why staying close to humanity isn’t optional.
 cover: https://images.unsplash.com/photo-1496293455970-f8581aae0e3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxOXx8bXVzaWN8ZW58MHx8fHwxNzkwMDgzODIzfDA&ixlib=rb-4.1.0&q=80&w=1080
 substack: https://nabirarashid.substack.com/p/keep-something-real-to-hold-onto
 ---
 
-a few months ago a close friend wanted to talk to me about ai art. she had a lot of feelings about it and wanted to know where i stood, and i told her honestly that i didn’t have a stand yet. i was still developing one. i think that’s a better thing to say than faking a position.
+a few months ago, one of my close friends wanted to talk to me about ai-generated art; she had a lot of feelings against it and wanted to know where i stood. at the time, i was pretty indifferent to the subject and so i told her i didn’t have a stance (i thought that was better than faking a position).
 
-i can now tell you the exact moment i got one.
+i think it’s safe to say i’ve finally got one.
 
 ## before
 
-when ai-generated art first started blowing up, i didn’t really connect with the issue deeply. it just wasn’t a soft spot for me, so as selfish as it sounds, i didn’t have a big problem with it. i figured human art would always be the thing that’s actually valued and ai art was a shortcut that would sort itself out.
+i remember when ai art first started blowing up, i didn’t find myself really connecting with the issue very deeply. i assume it was because it wasn’t much of a soft spot for me, as selfish as it sounds.
 
-i wasn’t defending it. i just wasn’t bothered.
+i simply wasn’t bothered by how it threatened human art, since i categorized it in the same bucket as ai automating and replacing manual jobs. this is the attitude i expect most people who don’t have a deep connection to art to hold.
 
 ## the song
 
-i started my 1A term at waterloo and i’m already loving it, even though it’s only been about two weeks. and when i went home to visit my parents last weekend, we were driving somewhere and they played me a song.
+i recently started my 1a term here at waterloo and it’s only been a couple weeks. last weekend, i went home to visit my parents and we were in our car on a long night drive, when they played me a song.
 
 ![gray turntable playing](https://images.unsplash.com/photo-1496293455970-f8581aae0e3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxOXx8bXVzaWN8ZW58MHx8fHwxNzkwMDgzODIzfDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 *Photo by [Travis Yewell](https://unsplash.com/@shutters_guild) on [Unsplash](https://unsplash.com)*
 
-some context on what music is to me. normally i listen to gracie abrams, olivia rodrigo, 80s stuff, and pakistani and urdu songs. the urdu music especially has such high nostalgic value for me. listening to those songs instantly gives me flashbacks to being a kid, sitting in the car on long family drives. and now that i’ve actually moved out for college, that music has gotten more important, not less. i can genuinely tear up listening to it. it carries an emotional weight my other genres don’t always hit.
+before i get more into this, i thought i’d explain my personal connection to music. normally, i listen to gracie abrams, olivia rodrigo, 80s jams and many urdu/bollywood songs. the urdu songs mean the most to me out of them all, especially since they hold immense nostalgic value from when i was much younger. they bring me back to the long drives in my family’s first car, and serve as an emotional anchor that grounds me, especially after having moved out for university.
 
-so we’re in the car, which is the exact place that music lives for me, and my parents play a song made to mimic the style of a really popular artist in the urdu music industry. when they told me it was ai-generated i was like, sure, go ahead, let me listen.
+so continuing from where i left off, we were in the car and my parents played a new urdu song for me that they’d been especially excited about.
 
-and when i actually heard it i felt physically repulsed. i don’t know how else to explain it. i was genuinely disgusted.
+when they played it, i thought it sounded a little off-putting, but i honestly couldn’t put my finger on it. i thought it may have been that it was slightly dissonant, although it seemed to follow the conventions of the style to my knowledge, and i also wasn’t proficient enough in the language to critique the diction used in the lyrics.
 
-sound-wise it was fine. it followed all the conventions and formulas of that style, and besides some weird phrasing here and there it sounded pretty good. but something felt so deeply off.
+and then, my parents revealed to me that it was an ai-generated song.
 
-i think what disturbed me was realizing there wasn’t a real person behind it. no human soul, no genuine emotion, no actual story being shared. i was having a feeling about something with nothing behind it, and it made me feel empty.
+that was the moment i felt physically repulsed by what i was hearing. i almost immediately asked them to switch the song, i don’t know how to explain it. i just felt really disgusted.
 
-and the weirdest part is i was the only one in the car who felt that way. my parents thought it was creative and impressive.
+i think what disturbed me most was that there wasn’t a real human behind the song. and somehow the oddness of that was apparent even before i was aware it was generated by ai. i still don’t know how to explain the feeling, but it was sort of emotionless and empty, if that makes sense.
+
+what’s also weird is that i was the only one in the car who felt that way, since my parents thought it was impressive. ironically, it seems more fitting for the reactions to be the other way round given my tech background and my parents’ deeper connection to urdu music.
 
 ## so what was that
 
-i’m taking a philosophy course this term, and about a week later we covered a concept that gave me language for it.
+i’m currently taking a philosophy course this term, and a week later we covered a concept that i believe is pretty relevant here.
 
-it comes from harry frankfurt, who wrote an essay called on bullshit, and the argument is that bullshit isn’t the same as lying. a liar is actually engaged with the truth. they know what’s true and they’re steering you away from it on purpose, which means they’re playing the same game as an honest person, just from the other side. a bullshitter isn’t playing that game at all. they’re not aiming at the truth and they’re not aiming away from it. they just don’t care what’s true. the indifference is the whole thing.
+it comes from Harry Frankfurt, who wrote an essay called *On Bullshit*. essentially, the argument is that bullshit and lying are distinct. a liar is actually concerned with the truth, since they know what’s true and are intentionally steering you away from it. however, a bullshitter doesn’t care about the truth and is simply indifferent to it.
 
-and here’s the part that stopped me. what makes something bullshit isn’t that it’s false, it’s that it’s phony. and a phony thing doesn’t have to be worse than the real thing in any way except that it isn’t real. it can be an exact copy.
+although the context of the essay fits more with people, i do see how it connects to ai. a language model is actually a purer example of a bullshitter than any human Frankfurt was discussing, since a model built on weights isn’t really in a position to care about truth (in this case, the authenticity of the music).
 
-that’s the song. technically fine, all the conventions, sounded good. the defect wasn’t in what it was, it was in how it was made.
-
-which also means a language model is a purer case of this than any person frankfurt was writing about. a human bullshitter at least has the option of caring about truth and turns it down. a model doesn’t have a relationship to truth to turn down.
-
-there’s a newer version of the idea too, that what makes something bullshit is less about how it treats the truth and more about how it treats you, that the person talking doesn’t care whether you believe them. which honestly complicates my whole reaction, because with a generated song there’s nobody who doesn’t care. there’s just nobody. that one i’m still chewing on.
-
-## okay, two things
-
-i was told it was ai before i heard it. so i don’t actually know whether i’d have felt any of that if nobody had said anything. i’d love to tell you i would have. i can’t.
-
-and my parents weren’t bothered, and this is their music in a way it isn’t quite mine. their nostalgia is the original, mine is inherited through those car rides. two people with deeper roots in that tradition heard exactly what i heard and thought it was impressive. so there’s a real possibility i’m the outlier here rather than the one seeing clearly.
-
-i’m not going to pretend either of those away. but i also don’t think being able to detect it is the point, and i want to explain why, because it’s the actual thing i’ve been trying to say.
+there’s also a more nuanced version of the idea we discussed in class, where bullshit is defined more by how it treats its audience instead of just its relationship with the truth. this complicates and strengthens what i’m trying to say here: ai creating music isn’t bothered with how listeners receive it and relate to it. a human artist does care, and creates music based on the truth of what they feel and what they want others to feel.
 
 ## the part that scares me
 
-the more of this we consume, the more exhausting it gets to work out what’s real. and people don’t stay in that state forever. they get tired and go passive, or they decide everything is fake and stop trying. either way someone benefits from a population that no longer knows what to believe, and it isn’t the population.
+ohhh boy. this is what’s been on my mind a lot lately. the more of this ai-generated media we consume, the more conditioned we are to accept it as normal. i don’t even want to say that we get more exhausted from discerning what’s true, since we’re pretty much willingly consuming it at this point (continuing to interact with brain rot and slop, music included).
 
-you can already see it in the low stakes stuff. those ai videos that go around where nobody is even pretending they’re real, the fruit ones and whatever else is trending this month. nobody is deceived. everyone knows. they spread anyway. so the problem was never really deception, which is why knowing doesn’t fix it.
+and i won’t stop stressing how much art matters in representing the essence of humanity. art including music, painting, writing, poetry — all examples of raw expressions of our collective stories, histories, lessons and emotions that are part of the human experience. they’re how we have stayed in contact with what it means to be human, across timelines and generations of individuals we’ll never meet, and they’re how we need to stay connected moving forward too.
 
-and art matters here because of what art has been doing for us this whole time. music, painting, writing are raw expressions of our collective stories, our history, our lessons, the emotions everyone gets handed eventually. love and grief and jealousy. they’re how we stay in contact with what it actually means to be human, across generations of people we’ll never meet.
+this contact is essential, because there’s already a lot of noise in the world we live in and it’s really easy to get overwhelmed by systemic distractions or sucked into echo chambers. by ensuring these touch points stay in our lives, we can still limit how much we get swayed and recalibrate ourselves.
 
-that contact is a baseline. it’s the thing you measure everything else against. algorithms and echo chambers were already pushing us around, but you can notice you’re being pushed as long as you have something fixed to check yourself against. lose the anchor and there’s nothing left to measure with. you can be moved in any direction and not feel it happening, and at that point whoever wants to move you can.
-
-[my last piece](https://nabirarashid.substack.com/p/i-finally-see-the-glass) was about walls you can’t see, and how the dangerous ones are dangerous precisely because they don’t feel like walls. this is the same problem from the other side. without something real to hold yourself against, you never notice the room is moving.
+however, if we completely lose touch with what it means to be human, this poses a great threat not just to us individually, but on a much larger scale (which is what is happening at the moment). i believe the end result of us as a population not caring that so much of what we consume isn’t authentic and is disconnected from the core of humanity makes us incredibly easy to manipulate. and i’ll let you take a guess who benefits from such a passive population.
 
 ## and me
 
-i should say the obvious thing before someone says it for me. i’m a cs student, i work in ai, i use these tools most days and i intend to build with them.
+i think there’s an elephant in the room i ought to address. i am a cs student who does research in advancing the capabilities of ai. i also use many such tools in my daily life, so where do i draw the line?
 
-so where’s my line? the best i’ve got is that it depends on what the thing is for. nobody listens to a function for the soul behind it. code is a tool and i don’t need a person on the other end of a tool. but art is somebody telling you something, and the whole transaction depends on there being a somebody. remove the person from a function and you get a faster function. remove the person from a song and you get an object shaped like a song.
+the best i’ve got at the moment is that i limit it to tasks that don’t compromise my epistemic and intellectual growth. although ai automates much of modern coding, i still strictly ensure i am in charge of the high-level decision-making process. i still take time out of my day to read classic literature (shoutout *Jane Eyre* at the moment) for non-technical cognitive stimulation, by limiting my social media scroll time. i’ve also tried to diversify my taste in **human-made** music to get more exposure to what other genres have to offer.
 
-i’m not fully sure that line holds. i can already feel where it gets blurry and i don’t want to pretend it’s cleaner than it is.
+i’m not really sure if this is sufficient, and not sure if i’ll ever be sure. i’d say i’m satisfied with the blurriness as long as the intent is clear, though.
 
 ## so what do we actually do
 
-not detection. i don’t think the answer is getting really good at spotting what’s generated, and i don’t think ai-generated work is going to be banned or that i’d want it to be.
+i’m not going to say better ai detection. i’ve mentioned earlier that the current issue goes beyond spotting what’s ai-generated.
 
-the answer i keep landing on is much more boring and much harder. stay in direct contact with the real thing. keep listening to the songs somebody wrote because something happened to them. read the book a person sat with for years. sit with the art that was made by a human being trying to say something true, on purpose, to other human beings.
+the answer i do find myself landing on is pretty boring and hard, but i stand by it: stay in direct contact with real things that connect you to greater humanity. whether that means listening to certain songs, reading a genre of fiction, watching art or simply researching philosophy.
 
 ![a pile of books sitting on top of a wall](https://images.unsplash.com/photo-1680973543493-6c03e66402fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHw2fHxib29rc3xlbnwwfHx8fDE3OTAwNDg1MDV8MA&ixlib=rb-4.1.0&q=80&w=1080)
 
 *Photo by [Rhamely](https://unsplash.com/@rhamely) on [Unsplash](https://unsplash.com)*
 
-not out of purity, and not so you can win an argument about whether a track was generated. because that contact is the only thing keeping your sense of what’s human calibrated, and a person with a calibrated sense of what’s human is much harder to push around. that’s the whole defense. it’s not a policy, it’s a practice, and it’s the one thing in this entire situation that’s actually up to us.
+i strongly believe advancing technology is a noble pursuit and i won’t pretend otherwise, even if it might have sounded that way throughout this entire essay. but it’s still crucial for us to appreciate the ways we have represented our stories for centuries to preserve our sense of what’s human. this way, we’re also harder to push around in an era where it’s immensely easy to lose ourselves in social schemes and distractions.
 
-advancing this technology is genuinely amazing and i’m not going to pretend otherwise, i’m going to spend my life on it. but it’s turning into something that can be used to move people, and the people who’d like to move you are not going to stop and ask whether you have your bearings.
-
-because the scary part was never that there was nobody on the other end of that one song. it’s who gets to steer us once we’ve stopped being able to feel the difference.
-
-so keep something real to hold onto. that’s the whole thing.
+so here’s to keeping something real to hold onto 壟

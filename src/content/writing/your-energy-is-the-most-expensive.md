@@ -1,43 +1,47 @@
 ---
 title: your energy is the most expensive thing you give away for free
 date: 2026-07-17
-excerpt: i spent a year treating brain rot as food for my soul, and it quietly taught me what i was worth.
+excerpt: it took me a year to realize what i really wanted myself to consume.
 cover: https://images.unsplash.com/photo-1617049483020-bf5a76956409?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwyfHxhdHRlbnRpb258ZW58MHx8fHwxNzkwMjY3MDE1fDA&ixlib=rb-4.1.0&q=80&w=1080
 substack: https://nabirarashid.substack.com/p/your-energy-is-the-most-expensive
 ---
 
-so i used to spend a genuinely embarrassing amount of time scrolling instagram. and not even good instagram. i’m talking brain rot. the most fried, meaningless, AI slop content imaginable, and i found it hilarious.
+i’m gonna preface this by saying i used to spend an embarrassing amount of time scrolling instagram up until a few months ago. and it wasn’t even quality content, i’m talking absolute brain rot.
 
-and honestly? i get why i was doing it. i was in IB at the time, and if you know, you know. i was stressed constantly, and the scroll was the one place where nothing was asked of me. so without really noticing, i started treating brain rot as, like, the food for my soul. that was the nourishment i was giving myself at the end of every day.
+i think we all have seen those ai fruit videos, for example. they’re pretty meaningless, but i found ai slop really amusing back then.
 
-it took finishing my exams, going on vacation, and properly detaching from everything to see it clearly: where we direct our energy matters so much, because our energy is precious and limited. and i was pouring mine into content that was engineered to catch it, not content that deserved it.
+however, i do get why i was doing it (i won’t disrespect past nabira completely). for context, i was in IB at the time and it was peak college app season. it was probably the most stressed i’ve ever been in my life and scrolling was one of the few places i found comfort, where i could sort of just lose myself in the process. so without me really noticing, i soon started treating brain rot as food for my soul, something i remember prioritizing at the end of every day before going to bed.
 
-### everything wants your attention
+it took committing to college, finishing my ib exams and going on vacation (basically a looooot of detachment) to start seeing it clearly. our energy is so incredibly valuable, we essentially control what our body and mind consume. so now the question arises: what do we then pour our energy into to make the most of this?
+
+## everything wants your attention
 
 ![womans face with green eyes](https://images.unsplash.com/photo-1617049483020-bf5a76956409?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwyfHxhdHRlbnRpb258ZW58MHx8fHwxNzkwMjY3MDE1fDA&ixlib=rb-4.1.0&q=80&w=1080)
 
 *Photo by [Brands&People](https://unsplash.com/@brandsandpeople) on [Unsplash](https://unsplash.com)*
 
-here’s the thing i keep coming back to. the news, advertisements, social media, all of it is competing for exactly one resource: your attention. that’s the whole game. and whatever wins your attention gets to decide what narratives you’re exposed to, over and over, until they quietly become part of how you see the world.
+i think this documentary is pretty well-known, it’s called *The Social Dilemma*. i was shown this probably four times in all of my school years total, and i honestly disregarded it back then since it got boring. i still probably wouldn’t sit down to watch it again, but it’s essentially what i keep coming back to.
 
-and i think that’s the real frame for all of this. the narratives we consume either empower us or disempower us. there isn’t really a neutral option.
+the news, advertisements and social media (and probably so much more out there too) are all competing for one resource: our attention. this is really important to be aware of because what wins our attention basically decides what narratives we’re exposed to repeatedly until they concretize into our worldview. Northrop Frye captured the essence of this beautifully in *The Educated Imagination* when he discussed how powerful rhetoric is in controlling our perception of the world.
 
-content that teaches you something, or makes you feel genuinely good, or helps you build a worldview you actually believe in? that’s empowering. it compounds. but the cheap stuff, the slop, the stuff made purely for the dopamine hit? it feels good in the moment, and then you step away and realize you don’t feel good at all about where that hour went. and over time i think it does something sneakier: it disempowers you, because on some level you start to believe that this meaningless content is what you’re worthy of. that this is your level. if that makes sense.
+the main frame of this that i want to focus on in this article (since there are many, i must say haha) is how the narratives we consume can very easily empower or disempower us, and we should be conscious of this.
 
-for knowledge, most of us are covered. we have school, work, whatever we’re building. but food for the *soul* is the thing nobody hands you a curriculum for, and it’s the thing the algorithm is happiest to replace with junk.
+for example, content that makes you feel genuinely good to the core is empowering. this can be anything from educational content and quality films to documentaries and fiction. on the other hand, stuff like ai slop and a lot of short form content can make you feel good momentarily, but i’m confident i’m not alone in saying that the happiness proceeds to fade away in the next hour or so. that’s primarily because that content is curated for the sole purpose of the dopamine hit and it’s disempowering when you begin to realize it’s meaningless and not worthy of your time.
+
+i am a strong advocate for reading fiction so i might be biased here, but i don’t think the takeaway is to stop consuming media. media is so important in how we build our understanding of ourselves as well as the vast world that lies in front of us. work and education are important for our mind, but consuming the arts through media or other forms feeds our soul. and that’s precisely why we must be intentional about the media we interact with instead of passively letting the algorithm decide.
 
 ### what i changed
 
-i started reading classics, and lowkey found a love for literature i didn’t know i had. i’ve been reading Jane Austen, and it’s so interesting to watch her build out the societal norms and conventions of her world and show how deeply they shape people.
+i started reading classics, and honestly found a really deep love for literature i didn’t know i had. it started with reading *Frankenstein* and *Perfume* for school, and Jane Austen over the summer (check out my [Goodreads](https://www.goodreads.com/user/show/202732973-nab-reinstein?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadmR5K7DoEnbw3_Cd3qt_JYTWFzWlxWWJYlfcC9chc1Zv1XkpY9u9PyirdLRA_aem_IiGLZBRmXGjGk03HmfNcBA&utm_content=link_in_bio&utm_medium=social&utm_source=ig))! currently, i’m reading *Jane Eyre* and i might write about it soon, but that’s for another day.
 
-and here’s the part that surprised me: it changed how i watch everything else too. i’ve been watching Marvel movies lately, which, i know, does not immediately scream “meaningful content.” but i’ve been watching them through this lens from Northrop Frye’s writing about literature, noticing the conventions of the superhero story, the patterns, how they rhyme with stuff that’s centuries old. the same movie i would’ve half-watched while scrolling became genuinely interesting, because i brought something to it. meaningful consumption is honestly less about *what* you watch and more about the lens you bring.
+regardless of the genre, whether it’s romance or gothic, i’ve learnt so much about the progression of societal norms across vast time periods of human history. overall, it’s demolished and rebuilt my worldview by putting the aspects of the human experience into perspective for me.
 
-even my scrolling changed. i still scroll, i’m not going to pretend i became a monk. but now it’s mostly substack, reading people’s thoughtful little epiphanies and reflections, and those insights actually make me feel good in a way that lasts past the scroll.
+i feel as though this mindset has changed how i watch everything else too. i watched a lot of marvel movies over the summer, which, i’ll be honest, does not scream “meaningful content”. but watching them through the lens of what Frye wrote about literature, i’ve made many connections to the conventions of the superhero story, and how that relates to the desired traits humans project onto them. this also taught me an important lesson that meaningful consumption is a lot less about what you watch and more about the meaning you create out of it.
 
-and here’s the kicker: i think that feeling is what i was looking for the entire time. even deep in my brain rot era, i was seeking *something* from the scroll. some sense of meaning, or connection, or a thought worth keeping. i was just looking for it in a place that was structurally incapable of providing it.
+my scrolling has changed too. i still scroll, woah shocker am i right? but yeah i still get a little bit of that daily scroll in, though i try to limit it to literary epiphanies and reflections on Substack or Instagram, or tech updates from Twitter. i would say this makes me feel a lot better than the ai slop reels from before.
 
 ### so, the point
 
-you can’t always control what content exists, or how aggressively it’s pushed at you. but you can be intentional about what you let in. and i think the question worth asking about anything you’re consuming is really simple: is this narrative empowering me or disempowering me? is this making me more of who i want to be, or quietly convincing me to want less?
+we don’t live in an ideal world, but i believe in living in the current world with a vision of the world you’d like to live in. although we can’t control what content exists, we can play an active role in fighting back against this systemic manipulation by being deliberate about what you let in.
 
-your energy is the food you feed your soul. the algorithm is very happy to cater, buttt… maybe don’t let it pick the menu.
+one last thing: go easy on yourself! it’s perfectly fine to consume disempowering content at times (yes, brain rot) — we are imperfect beings and the best we can do is keep trying to fix our habits as long as we’re clear about our intentions.
