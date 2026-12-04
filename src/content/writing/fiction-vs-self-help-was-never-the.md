@@ -6,9 +6,9 @@ cover: https://images.unsplash.com/photo-1781604882547-7a6c70a18a8d?crop=entropy
 substack: https://nabirarashid.substack.com/p/fiction-vs-self-help-was-never-the
 ---
 
-earlier this term, a particular incident took place, which i’m not going to detail here. however, here’s the main shape of it, for the sake of laying down some context for this piece: i was chasing an opportunity on my own while staying closed off from any help, and it pretty much backfired. not only did i not get the opportunity, but in the process i was also publicly accused of something i didn’t do, in front of many people whose opinions i thought i cared about.
+earlier this term, a particular incident took place, which i’m not going to detail here. however, here’s the main shape of it, for the sake of laying down some context for this piece: i was chasing an opportunity on my own while staying closed off from any help, and it pretty much backfired. not only did i not get the opportunity, but in the process i was pretty much also publicly humiliated for something i didn’t do (it wasn’t as serious as i’m making it sound, though).
 
-it took me a couple days of crying my heart out to get over it. but honestly, in hindsight, the part of the entire situation that stung the most wasn’t really just the public embarrassment. i’m positive it was the mere fact that i was misrepresented over something i didn’t do, and i was pretty much helpless about it.
+it took me a couple days of mourning over the situation to get over it. but honestly, in hindsight, the part of the it that stung the most wasn’t really just the public embarrassment. i’m positive it was the mere fact that i was misrepresented over something i didn’t do, and i was pretty much helpless about it.
 
 ## **the quote that walked me there**
 
@@ -38,7 +38,7 @@ and so i read a summary of what it had to say, specifically the part my dad was 
 
 my immediate response to this was a little arrogant, i won’t lie. i thought it was useless since this was already the lesson i had learnt the hard way that very week, and was pretty much what i had expressed to my best friend earlier in my own words before even seeing it in the book. so this ended up confirming my belief that self-help books are really useless, since you only learn these lessons meaningfully through your own personal experiences in life.
 
-i also felt like exploring where my avoidance of self-help books was rooted, since i haven’t actually read enough of them to have a stance on this. i think my social media feed definitely had a part to play in this, given i was developing a greater love for classic literature (that i still hold today). another source could have also been the people i really look up to for their eloquence and sophistication, specifically Natalie Portman and Tom Hiddleston, who are incredibly well-read in the classics.
+i also felt like exploring where my avoidance of self-help books was rooted, since i haven’t actually read enough of them to have a stance on this. i think my social media feed definitely had a part to play in this, given my feed was aware i was developing a greater love for classic literature (that i still hold today). another source could have also been the people i really look up to for their eloquence and sophistication, specifically Natalie Portman and Tom Hiddleston, who are incredibly well-read in the classics.
 
 frankly speaking, i’m still not a huge supporter of self-help books. but i will retract my previous statement and come clean that i don’t believe they’re useless. i think their purpose can be argued to be as meaningful as the lessons one takes away from reading fiction, although the way they’re imparted can vary in effectiveness.
 
@@ -52,7 +52,7 @@ in the meantime, i’ve also cracked open *Jane Eyre* again. i’m only through 
 
 *Photo by [Elaine Howlin](https://unsplash.com/@elaineh) on [Unsplash](https://unsplash.com)*
 
-there was a scene, though, that stuck with me (i actually smiled really hard when i got to this part). it was when Jane, who had been publicly accused of being a liar in front of her entire school, got her name cleared with the help of a lovely teacher, Miss Temple. and Jane went on to describe the feeling of finally being able to start anew from her extremely troubled childhood.
+there was a scene, though, that stuck with me (i actually smiled really hard when i got to this part). it was when Jane, who had been publicly accused of being a liar in front of her entire school, got her name cleared with the help of her lovely teacher, Miss Temple. and Jane went on to describe the feeling of finally being able to start anew from her extremely troubled childhood.
 
 i don’t know if i’ll ever be able to explain how reading that made me feel, but i’ll give it a try. i think the previous incident i had gone through explains a huge part of it. i had been misrepresented in front of many people i interact with a lot in my day-to-day, and my reputation was something i wanted to protect since i had spent a lot of time and effort building it.
 
@@ -66,7 +66,7 @@ Annie Dillard has a famous line in *The Writing Life*, “how we spend our days 
 
 so the question i’ve been asking myself for a couple of months (and one others have asked for my opinion on as well) is: should it be fiction or self-help books?
 
-let me summarize what we’ve got before i attempt a conclusion. i initially learnt a warped version of a lesson from fiction, then painfully corrected it through my personal experience. i then had that takeaway confirmed by a self-help book a week later in debatably better-articulated words. and lastly, fiction returned to validate the overall experience and my inspiration for moving on.
+let me summarize what we’ve got before i attempt a conclusion. i initially learnt a misinterpreted version of a lesson from fiction, then painfully corrected it through my personal experience. i then had that takeaway confirmed by a self-help book a week later in debatably better-articulated words. and lastly, fiction returned to validate the overall experience and my inspiration for moving on.
 
 i live for nuance, if it’s not obvious by now. i would say that this really doesn’t have to be a zero-sum question: self-help books and no fiction, or vice versa. i think fiction does a great job at grounding us in the eternal human experience, and recalibrating our attitude to life — the common themes of what we struggle with, our desires and how we live with our flaws. on the other hand, self-help books can be great at cleanly presenting important human lessons from the perspective of individuals who have done their due diligence in gathering them.
 
