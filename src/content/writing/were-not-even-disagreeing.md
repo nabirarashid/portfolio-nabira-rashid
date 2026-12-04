@@ -1,7 +1,7 @@
 ---
 title: we're not even disagreeing
 date: 2026-10-11
-excerpt: breaking down the norms of assertion, and why our loudest fights aren't really fights.
+excerpt: understanding the norms of assertion, and why our loudest fights aren't really fights.
 cover: https://images.unsplash.com/photo-1459356067573-0a190eb1fcf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHwxNHx8Y2F2ZXxlbnwwfHx8fDE3OTE2ODQxMjF8MA&ixlib=rb-4.1.0&q=80&w=1080
 substack: https://nabirarashid.substack.com/p/were-not-even-disagreeing
 ---
@@ -24,7 +24,7 @@ when we first covered this in class, i honestly had alarm bells ringing in my he
 
 there were three main ways i thought i’d cover.
 
-## station one: the inputs
+## our source of information
 
 okay this may sound basic but i think my oldest observation of this came from the internet, even before i ever knew of the philosophy behind it. in primary school, we were introduced to how searching the same thing as someone in a different geographical location produced different results.
 
@@ -32,7 +32,7 @@ this might start sounding similar to what i was saying earlier with how these di
 
 the search engine honestly seems like a pretty tame version of what we have now. the depth of the personalization algorithms used in modern social media feeds complicates the discrepancy in epistemic community knowledge far beyond geographical location. the risk of falling into echo chambers is immensely high, which means our “epistemic communities” are now very extreme and distorted versions of what we already believe in. it’s pretty self-explanatory how dangerously manipulative this is in misleading our view of the real communities we live in.
 
-## station two: the exemption
+## the case of faith
 
 another case i thought of is a little different in nature, and i have to be careful with it since it is a more sensitive topic to touch on.
 
@@ -40,7 +40,7 @@ faith is defined as believing in something without the need for evidence. i tota
 
 i’m not going to pretend like i’m the first person who’s been stuck here since there’s been too many philosophers dedicating their lives to this subject. it can also be argued that faith doesn’t **break** the rules of assertion but rather **sits outside** them by design. either way, this certainly complicates how arguments and communication operate in a society holding a variety of faiths, where it becomes hard to build a satisfactory shared picture.
 
-## station three: the rulebook fight
+## what politics is actually about
 
 the third one brings up another angle of this, which i think is where most of our political exhaustion comes from.
 
@@ -52,7 +52,7 @@ the conservatives anchor to an older set of norms, while the progressives keep r
 
 i think this is why many of these public arguments seem futile since the real point of contention is which knowledge base serves as the foundation for discussion, which doesn’t leave much room for the unit of rational exchange to operate.
 
-## the part where it turns around on me
+## where it turns around on me
 
 so those were the three aspects i felt strongly about, but there’s one last thing.
 
@@ -66,7 +66,7 @@ plato wrote the story with a guaranteed “outside” where the freed prisoner h
 
 stepping away from the bigger picture for a moment, i want to focus on me. this entire essay is from my perspective, heavily shaped by my philosophy class and a Substack feed tailored to my beliefs. i could certainly also be in an echo chamber, and so i don’t have the credibility to claim whose “state of the art” is real and valid.
 
-## what’s left, then
+## attempting a conclusion
 
 related to what i mentioned in my third example, you may realize most fights you’re involved in are simply rooted in different evidence being the basis of each side’s perspective. and if you aren’t able to agree on that foundational base in the first place, then knowing that no amount of arguing will help could save you some energy.
 

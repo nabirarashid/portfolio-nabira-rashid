@@ -78,4 +78,4 @@ the answer i do find myself landing on is pretty boring and hard, but i stand by
 
 i strongly believe advancing technology is a noble pursuit and i won’t pretend otherwise, even if it might have sounded that way throughout this entire essay. but it’s still crucial for us to appreciate the ways we have represented our stories for centuries to preserve our sense of what’s human. this way, we’re also harder to push around in an era where it’s immensely easy to lose ourselves in social schemes and distractions.
 
-so here’s to keeping something real to hold onto 壟
+so here’s to keeping something real to hold onto 🥂
