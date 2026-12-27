@@ -11,12 +11,12 @@ export interface Project {
 
 const projects: Project[] = [
   {
-    title: "brand reach",
-    description: "an ai-powered content generator and auto-poster.",
-    link: "https://devpost.com/software/brandbreach",
-    tag: "first hackathon",
-    techStack: ["python", "flask", "cohere api", "stable diffusion", "tweepy"],
-    details: `cohere writes the captions, stable diffusion makes the visuals, and the twitter api posts them.`,
+    title: "precedent",
+    description: "an open source tool that searches agent runs by what the agent did, not how the log is worded.",
+    link: "https://github.com/nabirarashid/precedent",
+    tag: "currently building",
+    techStack: ["python", "numpy", "scipy", "scikit-learn", "pytest"],
+    details: `turns each run into a structural signature, then finds the past runs that behaved the same way.`,
   },
   {
     title: "mr. goose",
@@ -78,27 +78,6 @@ const projects: Project[] = [
     link: "https://github.com/nabirarashid/medical-image-registration-ablation",
     techStack: ["python", "pytorch", "numpy", "scipy", "nibabel", "wandb"],
     details: `ablation on oasis brain mri, separating architecture from regularization. 25.8% relative mse improvement, 99% fewer implausible deformations.`,
-  },
-  {
-    title: "codecompass",
-    description: "an ai tech stack recommender with cost estimates.",
-    link: "https://github.com/nabirarashid/langgraph-codecompass",
-    techStack: ["next.js", "python", "fastapi", "langgraph", "deepseek ai", "firecrawl", "tailwindcss"],
-    details: `describe a project in plain english and a langgraph agent returns a stack with costs, tradeoffs, and learning curves.`,
-  },
-  {
-    title: "mcp-complex",
-    description: "advanced web scraping with deepseek ai and bright data.",
-    link: "https://github.com/nabirarashid/mcp-scrape",
-    techStack: ["python", "deepseek ai", "bright data", "mcp", "langgraph"],
-    details: `a deepseek + bright data scraper that gets past captchas, javascript-heavy pages, and logins on its own.`,
-  },
-  {
-    title: "rythmhacks",
-    description: "modern hackathon platform and hacker dashboard.",
-    link: "https://rythmhacks-site.vercel.app/",
-    techStack: ["next.js", "react", "typescript", "tailwindcss", "mongodb", "jwt auth"],
-    details: `applications, hacker dashboards, schedules, and organizer tooling for a hackathon, in one platform.`,
   },
 ];
 
