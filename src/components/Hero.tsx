@@ -75,7 +75,7 @@ const Hero = () => {
             <div className="flex flex-col items-center sm:items-start">
               <h2 className="display-xl text-cafe-cream">nabira rashid</h2>
               <p className="body-copy text-cafe-cream mt-3 text-sm opacity-75 sm:self-end">
-                cs @ uwaterloo • builder & writer • coffee enthusiast
+                cs @ uwaterloo. i build in agent infra and write essays.
               </p>
             </div>
           </div>
@@ -86,7 +86,7 @@ const Hero = () => {
               className="typewriter-sizer font-mono text-[0.8125rem] tracking-[0.12em]"
               aria-hidden="true"
             >
-              always down for a coffee chat‸
+              thinking out loud on substack‸
             </span>
             <Typewriter
               options={{
@@ -96,8 +96,6 @@ const Hero = () => {
                   "balding @ waterloo",
                   "thinking out loud on substack",
                   "rereading the classics",
-                  "always down for a coffee chat",
-                  "compounding quietly",
                 ],
                 autoStart: true,
                 loop: true,

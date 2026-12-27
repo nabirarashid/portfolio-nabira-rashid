@@ -12,11 +12,11 @@ export interface Project {
 const projects: Project[] = [
   {
     title: "precedent",
-    description: "an open source tool that searches agent runs by what the agent did, not how the log is worded.",
+    description: "an open source library that gives ai agents usable memory.",
     link: "https://github.com/nabirarashid/precedent",
     tag: "currently building",
     techStack: ["python", "numpy", "scipy", "scikit-learn", "pytest"],
-    details: `turns each run into a structural signature, then finds the past runs that behaved the same way.`,
+    details: `finds past runs that did the same thing, matched on behavior rather than wording.`,
   },
   {
     title: "mr. goose",

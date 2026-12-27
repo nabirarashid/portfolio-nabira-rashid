@@ -19,10 +19,10 @@ const rules: Rule[] = [
   },
   {
     name: "attention is raw material",
-    note: "most of what competes for it isn't trying to build you anything.",
+    note: "most of what competes for it won't give you anything back.",
   },
   {
-    name: "nuance over noise",
+    name: "leave room for nuance",
     note: "every interesting question has more sides than the internet allows.",
   },
   {
@@ -92,11 +92,10 @@ const HouseRules = () => {
         </div>
 
         <p className="body-copy house-board__intro mt-10">
-          i build at an intersection: agent infrastructure and evals on one side,
-          literature and philosophy on the other. most people treat those as
-          separate lives. i think the second one is where the conviction for the
-          first comes from, and that our limits are imaginative long before
-          they're physical.
+          i work on agent infrastructure and evals, and i read a lot of literature
+          and philosophy. people tend to treat those as separate lives, but the
+          second is where my conviction for the first comes from. our limits
+          are imaginative long before they're physical.
         </p>
 
         <ul className="house-rules mt-9">
@@ -139,9 +138,9 @@ const HouseRules = () => {
 
         <div className="house-board__closer">
           <p className="house-board__closing">
-            the world is very big. i find that exciting rather than intimidating.
-            there is more to build, more to read, and further to go than any of
-            us can see from here.
+            the world is very big, and i find that exciting rather than
+            intimidating. there is more to build and more to read than i'll ever
+            get to.
           </p>
         </div>
       </Reveal>
