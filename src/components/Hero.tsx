@@ -86,16 +86,16 @@ const Hero = () => {
               className="typewriter-sizer font-mono text-[0.8125rem] tracking-[0.12em]"
               aria-hidden="true"
             >
-              thinking out loud on substack‸
+              reranking in jimmy lin's lab‸
             </span>
             <Typewriter
               options={{
                 strings: [
                   "building precedent",
                   "reranking in jimmy lin's lab",
+                  "reading jane eyre",
+                  "overthinking on substack",
                   "balding @ waterloo",
-                  "thinking out loud on substack",
-                  "rereading the classics",
                 ],
                 autoStart: true,
                 loop: true,

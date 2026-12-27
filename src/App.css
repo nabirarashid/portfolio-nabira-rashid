@@ -1193,6 +1193,8 @@ body.holding-cup .bean-cursor {
   display: flex;
   align-items: center;
   justify-content: center;
+  /* One line always, even if the cursor glyph runs a hair wider than the sizer. */
+  white-space: nowrap;
 }
 
 /* ============================================================

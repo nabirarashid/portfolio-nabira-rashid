@@ -30,16 +30,14 @@ const MenuSign = ({
           className="typewriter-sizer font-mono text-[0.8125rem] tracking-[0.12em]"
           aria-hidden="true"
         >
-          benchmarks for agentic search‸
+          something with a goose‸
         </span>
         <Typewriter
           options={{
             strings: [
-              "agent evals and retrieval",
-              "teaching agents to search",
-              "benchmarks for agentic search",
-              "sleep-deprived building",
-              "something with a goose in it",
+              "memory for agents",
+              "evals for rerankers",
+              "something with a goose",
             ],
             autoStart: true,
             loop: true,

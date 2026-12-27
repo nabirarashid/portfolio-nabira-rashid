@@ -14,16 +14,16 @@ interface Rule {
  */
 const rules: Rule[] = [
   {
-    name: "create luck",
-    note: "reach out, show up, take the room you don't think you deserve yet.",
-  },
-  {
-    name: "attention is raw material",
+    name: "guard your attention",
     note: "most of what competes for it won't give you anything back.",
   },
   {
     name: "leave room for nuance",
     note: "every interesting question has more sides than the internet allows.",
+  },
+  {
+    name: "create luck",
+    note: "reach out, show up, take the room you don't think you deserve yet.",
   },
   {
     name: "compound quietly",
