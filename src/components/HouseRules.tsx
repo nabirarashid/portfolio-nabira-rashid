@@ -92,10 +92,10 @@ const HouseRules = () => {
         </div>
 
         <p className="body-copy house-board__intro mt-10">
-          i work on agent infrastructure and evals, and i read a lot of literature
+          i work on agent infrastructure and evals, and i love reading literature
           and philosophy. people tend to treat those as separate lives, but the
-          second is where my conviction for the first comes from. our limits
-          are imaginative long before they're physical.
+          second is where my conviction for the first comes from. i believe our
+          limits are imaginative long before they're physical.
         </p>
 
         <ul className="house-rules mt-9">

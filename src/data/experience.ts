@@ -27,7 +27,7 @@ const experience: ExperienceEntry[] = [
     dates: "2026",
     location: "remote",
     description:
-      "first-authored a paper on surface-form bias in structural retrieval, from math problems to agent trajectories. retrieval over those trajectories lands below chance once the wording is controlled.",
+      "first-authored a paper on surface-form bias in structural retrieval. over agent trajectories, retrieval falls below chance once wording is controlled.",
     paper: {
       fullTitle:
         "Retrieved but not ranked: surface-form bias in structural retrieval, from mathematics to agent trajectories",
@@ -49,7 +49,7 @@ const experience: ExperienceEntry[] = [
     dates: "2025",
     location: "remote",
     description:
-      "sole-authored an ablation of medical image registration and segmentation on brain mri, with carnegie mellon. regularization on the deformation field mattered more than the extra architecture.",
+      "sole-authored an ablation of brain mri registration and segmentation, with carnegie mellon. regularization mattered more than the extra architecture.",
     paper: {
       fullTitle:
         "Architectural and Regularization Components in Deep Learning Medical Image Registration: Systematic Ablation Study",
@@ -71,7 +71,7 @@ const experience: ExperienceEntry[] = [
     dates: "2025",
     location: "hybrid",
     description:
-      "turned movie dialogue into a second-by-second emotion signal on the fmri scanner's clock, so the team could line language up against brain responses.",
+      "turned movie dialogue into a second-by-second emotion signal on the fmri scanner's clock, to line language up with brain responses.",
   },
 ];
 

@@ -12,7 +12,7 @@ const now: NowEntry[] = [
     title: "precedent",
     status: "currently",
     description:
-      "an open source library that gives ai agents usable memory: find past runs that did the same thing, matched on behavior rather than wording.",
+      "an open source library that gives ai agents usable memory, matching past runs on behavior rather than wording.",
     link: "https://github.com/nabirarashid/precedent",
     linkLabel: "github",
   },
